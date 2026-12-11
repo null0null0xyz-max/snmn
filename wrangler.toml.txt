@@ -1,0 +1,8 @@
+name = "nomoonlight"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+# Опционально: свой домен
+# routes = [
+#   { pattern = "nomoonlight.example.com", custom_domain = true }
+# ]
